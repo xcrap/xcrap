@@ -11,6 +11,7 @@ Building from a volcanic island in the middle of the Atlantic.<br>
 
 ## Open Source
 
+- **[Forma UI](https://github.com/xcrap/forma-ui)** — An HTML-first UI component library for Tailwind CSS, standalone HTML and React, with a native CLI. ([components & demos](https://xcrap.github.io/forma-ui/) · [npm](https://www.npmjs.com/package/formafui))
 - **[Serein](https://github.com/xcrap/serein)** — A listening instrument that turns music into responsive full-screen generative visuals.
 - **[Nest](https://github.com/xcrap/nest)** — Nest is a macOS app for managing local PHP development sites with FrankenPHP and MariaDB.
 - **[PhotoPro](https://github.com/xcrap/photopro)** — Photographer forecast app around weather and related special events. (Web and IOS Version)
